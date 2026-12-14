@@ -26,7 +26,7 @@ et garde le meilleur score.
 6. [Structure du projet](#structure-du-projet)
 7. [Points de test](#points-de-test)
 8. [Bugs connus et limites](#bugs-connus-et-limites)
-
+9. [Crédits](#crédits)
 
 ## Fonctionnalités
 
@@ -152,3 +152,7 @@ Les sept points de test du sujet sont vérifiés dans [TESTS.md](TESTS.md).
 - `MouseLook` est inclus mais désactivé : le réticule suit la souris sur l'écran.
 - Dans l'éditeur Unity, **Quitter** arrête simplement le mode Play.
 
+## Crédits
+
+- Sons et musique du menu : générés par synthèse.
+- Polices des panneaux : Orbitron et Rajdhani (SIL Open Font License).
