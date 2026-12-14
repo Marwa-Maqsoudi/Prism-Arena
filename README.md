@@ -11,6 +11,7 @@ et garde le meilleur score.
 **Dépôt GitHub :** https://github.com/Marwa-Maqsoudi/Prism-Arena
 
 **Auteur :** Maqsoudi Marwa · ENSAM Casablanca · Masters Technologies Immersives (TI) 
+
 **Enseignant :** Abdelhakim EL Ghayoubi
 
 ![Menu principal](docs/menu.png)
